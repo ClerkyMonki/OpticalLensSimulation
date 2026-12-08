@@ -1,0 +1,20 @@
+# Сборочные артефакты CMake и Visual Studio
+build/
+out/
+cmake-build-*/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# Исполняемые файлы и библиотеки вне build/
+*.exe
+*.obj
+*.lib
+*.pdb
+*.ilk
+
+# Сгенерированные отчёты
+optics_report.txt
+optics_report.csv
